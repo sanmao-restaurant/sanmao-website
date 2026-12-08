@@ -2,7 +2,7 @@
   "categories": [
     {
       "items": [
-        { "title": "烟熏猪脸 / Tête de porc fumée", "price": "9" },
+        { "title": "烟熏腊肉 / Poitrine de porc fumée", "price": "9" },
         { "title": "扇贝凉拌银耳 / St Jacques aux oreilles d'argent", "price": "18" },
         { "title": "花椒薄荷虾 / Crevettes frites feuilles de menthe", "price": "14" },
         { "title": "蛤蜊蒸蛋 / Oeuf vapeur aux palourdes", "price": "15" },
@@ -22,8 +22,7 @@
     },
     {
       "items": [
-        { "title": "水果拼盘白兔糖 / Bonbons et fruits de saison", "price": "8" },
-        { "title": "黑芝麻烤糍粑 / Riz gluant grillé au sesame noir ", "price": "8" }
+        { "title": "水果拼盘白兔糖 / Bonbons et fruits de saison", "price": "8" }
       ]
     }
   ]
